@@ -16,7 +16,7 @@ Unsatisfied dependency expressed through constructor parameter 0; nested excepti
 
 Controller Layer에 해당하는 내용에만 Test를 집중할 수 있도록 WebSecurityConfigurerAdapter를 스캔 대상에서 제외하고 @WithMockUser를 통해 Mock 인증 사용자를 생성
 ```
-@WebMvcTest(controllers = HelloController.class, 
+@WebMvcTest(controllers = UserController.class, 
         excludeFilters = { @ComponentScan.Filter(type = FilterType.ASSIGNABLE_TYPE, classes = SecurityConfig.class) })
 public class UserControllerTest() {
     ...
