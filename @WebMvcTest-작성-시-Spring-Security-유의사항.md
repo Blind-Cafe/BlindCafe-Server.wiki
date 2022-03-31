@@ -1,11 +1,11 @@
 @WebMvcTest 어노테이션을 사용시 다음 내용만 스캔하도록 제한
-> - @Controller,
-> - @ControllerAdvice,
-> - @JsonComponent,
-> - Converter / GenericConverter,
-> - Filter,
-> - WebSecurityConfigurerAdapter,
-> - WebMvcConfigurer,
+> - @Controller
+> - @ControllerAdvice
+> - @JsonComponent
+> - Converter / GenericConverter
+> - Filter
+> - WebSecurityConfigurerAdapter
+> - WebMvcConfigurer
 > - HandlerMethodArgumentResolver
 
 그냥 @WebMvcTest를 사용하는 경우 에러 발생
