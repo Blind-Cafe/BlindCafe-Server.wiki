@@ -1,0 +1,1 @@
+- 테스트없이 빌드하기 : `gradlew build --exclude-task test`
